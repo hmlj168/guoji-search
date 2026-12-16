@@ -1,0 +1,26 @@
+{
+  "skill_name": "international-search",
+  "evals": [
+    {
+      "id": 1,
+      "name": "general-web-search",
+      "prompt": "帮我搜一下最近关于 GPT-5 发布的最新英文新闻和讨论，我要看看海外技术社区什么反应。用国际搜索渠道。",
+      "expected_output": "使用国际搜索工具（Tavily/Exa/Serper）搜索 GPT-5 相关英文新闻，返回结构化结果含来源链接和摘要",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "social-media-research",
+      "prompt": "Reddit 上关于 Claude Code 的评价怎么样？帮我搜一下 r/programming 和 r/ClaudeAI 最近的讨论帖。",
+      "expected_output": "使用 ScrapeCreators 或 Tavily site:reddit.com 获取 Reddit 讨论内容，返回帖子标题、摘要、链接",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "deep-research-topic",
+      "prompt": "研究一下 Apple 的 AI 战略最新进展，包括他们最近的论文、收购动态、和对 Siri 的改进计划。需要深度全面的信息。",
+      "expected_output": "使用多个国际搜索工具进行深度研究，返回综合性的研究结果，含多源交叉验证和来源链接",
+      "files": []
+    }
+  ]
+}
